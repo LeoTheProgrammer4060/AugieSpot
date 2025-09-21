@@ -2,7 +2,7 @@
 import type { StudyLocation } from './types';
 import { Feature } from './types';
 
-export const CAMPUS_MAP_URL = 'https://i.imgur.com/eBf2e6X.png'; // A stylized, generic map
+export const CAMPUS_MAP_URL = 'https://map.concept3d.com/?id=415#!ct/17279?s/?mc/41.507222453005795,-90.55168204091996?z/17?lvl/0?share'; // A stylized, generic map
 
 export const STUDY_LOCATIONS: StudyLocation[] = [
   {
