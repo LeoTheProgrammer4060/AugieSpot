@@ -1,0 +1,5 @@
+{
+  "name": "Augie Study Spots Finder",
+  "description": "An interactive map for Augustana College students to discover the best study locations on campus, featuring filters for different needs and an AI-powered 'Vibe Check' for each spot.",
+  "requestFramePermissions": []
+}
